@@ -1,0 +1,64 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 7764,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "79.133.126.233",
+          "port": 0,
+          "users": [
+            {
+              "id": "6acc18fb-2cfb-40f8-a795-f6fea701cc44",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "type",
+      "tcpSettings": { "header": { "type": "http" } }
+,
+      "tlsSettings": {
+        "serverName": "92kndhev5f25.dxdx3.com",
+        "alpn": ["h2,http/1.1"],
+        "fingerprint": "firefox"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

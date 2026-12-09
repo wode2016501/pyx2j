@@ -1,0 +1,65 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 11199,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "sabirex-production-7e9227d9.up.railway.app",
+          "port": 443,
+          "users": [
+            {
+              "id": "c8c51efb-0a07-44f6-bec8-131cea784b55",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "type",
+      "wsSettings": {
+        "path": "/cdn/310a7084-9cc1-423a-9876-0a7635b64794/m?ed=2560",
+        "host": "sabirex-production-7e9227d9.up.railway.app"
+      }
+,
+      "tlsSettings": {
+        "serverName": "sabirex-production-7e9227d9.up.railway.app"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

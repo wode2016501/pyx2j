@@ -1,0 +1,70 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 4711,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "172.235.51.71",
+          "port": 443,
+          "users": [
+            {
+              "id": "3c17ead6-201a-4fba-8246-6327b911a1be",
+              "encryption": "none"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "reality",
+      "wsSettings": {
+        "path": "/ws",
+        "host": "itunes.apple.com"
+      }
+,
+      "realitySettings": {
+        "serverName": "itunes.apple.com",
+        "fingerprint": "chrome",
+        "password": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
+        "shortId": "4bf84b30"
+      }
+    },
+    "mux": {
+      "enabled": false,
+      "concurrency": 8
+    }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

@@ -1,0 +1,70 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 4010,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "196.240.4.23",
+          "port": 443,
+          "users": [
+            {
+              "id": "0a6d793d-c0a7-4085-ab1e-7a8273c6516e",
+              "encryption": "none"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "tls",
+      "xhttpSettings": {
+        "host": "",
+        "path": "/",
+        "mode": "auto"
+      }
+,
+      "tlsSettings": {
+        "serverName": "0a6d793d.ferrin.uk",
+        "alpn": ["h2"],
+        "fingerprint": "chrome"
+      }
+    },
+    "mux": {
+      "enabled": false,
+      "concurrency": 8
+    }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

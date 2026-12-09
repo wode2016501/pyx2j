@@ -1,0 +1,67 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 7115,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "erwintdfr-production.up.railway.app",
+          "port": 443,
+          "users": [
+            {
+              "id": "4525d0dc-a827-4510-88d6-4cb07025869b",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "sni",
+      "wsSettings": {
+        "path": "/api/oIpmHF",
+        "host": "erwintdfr-production.up.railway.app"
+      }
+,
+      "tlsSettings": {
+        "serverName": "erwintdfr-production.up.railway.app",
+        "alpn": ["http/1.1"],
+        "fingerprint": "chrome"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

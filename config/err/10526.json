@@ -1,0 +1,67 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 10526,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "ezraeilking445-production.up.railway.app",
+          "port": 443,
+          "users": [
+            {
+              "id": "e7a0ff04-010f-42e7-b257-c64a2a9bd6b5",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "type",
+      "wsSettings": {
+        "path": "/gw/b8cd6416-ae90-4b5f-bb98-72d7df659625?ed=2560",
+        "host": "ezraeilking445-production.up.railway.app"
+      }
+,
+      "tlsSettings": {
+        "serverName": "ezraeilking445-production.up.railway.app",
+        "alpn": ["http/1.1"],
+        "fingerprint": "edge"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

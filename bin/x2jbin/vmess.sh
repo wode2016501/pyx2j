@@ -6,8 +6,14 @@ printf "%0.11s" "$url"|grep "vmess://" >/dev/null || exec echo "[-] 只支持vme
 raw=$(printf '%s' "$url" | sed 's#^vmess://##')
 pad=$(( 4 - ${#raw} % 4 ))
 [ "$pad" -lt 4 ] && raw="$raw$(printf '=%.0s' $(seq 1 $pad))"
-json=$(printf '%s' "$raw" | base64 -d ) ||exec echo "[-] base64解码错误" >&2
-echo "$json" | awk '
+json=$(printf '%s' "$raw" | base64 -d ) 
+if test -n "$json" ;then
+	:
+else
+	exec echo "[-] base64解码错误" >&2
+	exit 1
+fi	
+echo "$json" |tr -d ' '|sed 's/:,/:"",/g'| awk '
 BEGIN { FS="\"" }
 {
     # 提取 key:value 对

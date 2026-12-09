@@ -1,0 +1,67 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 7169,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "NNmJKIo.TaiPeI101.indEVS.In",
+          "port": 0,
+          "users": [
+            {
+              "id": "98b419ef-83a2-4d1b-a23d-566b7f24477b",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "sni",
+      "wsSettings": {
+        "path": "/Iu415Fpf5REYxWLpTGA5AqzZ2Mj",
+        "host": "NnmjKIo.TaIpei101.iNdevS.iN"
+      }
+,
+      "tlsSettings": {
+        "serverName": "NnmjKIo.TaIpei101.iNdevS.iN",
+        "alpn": ["path"],
+        "fingerprint": "name"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

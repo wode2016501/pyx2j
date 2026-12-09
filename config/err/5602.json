@@ -1,0 +1,446 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 5602,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "",
+          "port": 443,
+          "users": [
+            {
+              "id": "",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "5.161.131.154",
+          "port": 443,
+          "users": [
+            {
+              "id": "e741be25-c051-4009-bc12-060ddb41f6cb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

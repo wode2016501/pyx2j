@@ -8,7 +8,7 @@
   "inbounds": [
     {
       "tag": "in_proxy",
-      "port": 4057,
+      "port": 4434,
       "protocol": "http",
       "listen": "0.0.0.0",
       "settings": {
@@ -21,22 +21,16 @@
 "outbounds": [
   {
     "tag": "proxy",
-    "protocol": "hysteria",
+    "protocol": "shadowsocks",
     "settings": {
-      "version": 2,
-      "address": "103.88.243.142",
-      "port": 11592
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "srv-17e124.21freedom.net"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "41edb44c8e"
-      }
+      "servers": [
+        {
+          "address": "202.50.253.18",
+          "port": 19999,
+          "method": "aes-256-gcm",
+          "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+        }
+      ]
     },
     "mux": { "enabled": false, "concurrency": 8 }
   }

@@ -1,0 +1,66 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 7014,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "nomino.11hi8itbaf.workers.dev",
+          "port": 443,
+          "users": [
+            {
+              "id": "a9f4de8b-68f1-44b6-b6a2-1db60940503a",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "fp",
+      "wsSettings": {
+        "path": "/wjofHsQtEuEywxEq.v.3dns.vip/ws-vmess",
+        "host": "nomino.11hi8itbaf.workers.dev"
+      }
+,
+      "tlsSettings": {
+        "serverName": "nomino.11hi8itbaf.workers.dev",
+        "fingerprint": "chrome"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

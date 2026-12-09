@@ -1,0 +1,456 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 5639,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "",
+          "port": 443,
+          "users": [
+            {
+              "id": "",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/api/v3/download.getFile",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/api/v3/download.getFile",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/api/v3/download.getFile",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/api/v3/download.getFile",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/api/v3/download.getFile",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/api/v3/download.getFile",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/api/v3/download.getFile",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/api/v3/download.getFile",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "gg1.tanglu.xyz",
+          "port": 443,
+          "users": [
+            {
+              "id": "a4d1d3dd-5097-4dd5-93fa-9b412233174f",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "path": "/api/v3/download.getFile",
+        "host": "ssrsub.v02.asuka.buzz"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

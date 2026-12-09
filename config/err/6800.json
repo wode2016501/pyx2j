@@ -1,0 +1,65 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 6800,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "node.socks5.kdns.fr",
+          "port": 0,
+          "users": [
+            {
+              "id": "de2b04aa-cc4d-4bc8-86e2-eca350671ea8",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "id",
+      "wsSettings": {
+        "path": "/de2b04aa-cc4d-4bc8-86e2-eca350671ea8-vm",
+        "host": "hawaiian-bald-shed-goes.trycloudflare.com"
+      }
+,
+      "tlsSettings": {
+        "serverName": "hawaiian-bald-shed-goes.trycloudflare.com"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

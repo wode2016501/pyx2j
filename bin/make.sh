@@ -11,7 +11,7 @@ sed 's/#.*//g' -i "$list"
 cat "$list" | strings | grep "://" | sort -u >0.tmp
 mv 0.tmp "$list"
 sed -E 's#^ss://([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})#vless://\1#g' -i "$list"
-sed -e 's/^[[:space:]]*//' -e 's#^hy2://#hysteria2://#g' -i "$list"
+sed -e 's/^[[:space:]]*//' -e 's#^hy2://#hysteria2://#g' -e 's/=\{1,9\}@/@/g' -i "$list"
 cat "$list" | awk -F '://' '{print $1}' | sort -u | while read x2j; do
     if which "$x2j.sh" >/dev/null; then
         grep "^$x2j://" "$list" >>0.tmp

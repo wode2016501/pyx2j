@@ -21,356 +21,37 @@
 "outbounds": [
   {
     "tag": "proxy",
-    "protocol": "hysteria",
+    "protocol": "vmess",
     "settings": {
-      "version": 2,
-      "address": "70.34.215.221",
-      "port": 20335
+      "vnext": [
+        {
+          "address": "node.socks5.kdns.fr",
+          "port": 443,
+          "users": [
+            {
+              "id": "36dba83c-5b10-48aa-aee3-6d85790a9bf3",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
     },
     "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "drhystuichdfy.samanidempire.org"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "80747420-96c4-4a2f-83e6-eea4e46beb09"
+      "network": "ws",
+      "security": "id",
+      "wsSettings": {
+        "path": "/36dba83c-5b10-48aa-aee3-6d85790a9bf3-vm",
+        "host": "smaller-independently-ball-mil.trycloudflare.com"
       }
-      ,"finalmask": {
-        "udp": [
-          {
-            "type": "salamander",
-            "settings": { "password": "U1wBrYQyFm" }
-          }
-        ]
-      }
-    },
-    "mux": { "enabled": false, "concurrency": 8 }
-  }
-]
-"outbounds": [
-  {
-    "tag": "proxy",
-    "protocol": "hysteria",
-    "settings": {
-      "version": 2,
-      "address": "140.238.213.114",
-      "port": 50160
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "off"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "84a506ca5aca505696a454d828420b3f"
-      }
-    },
-    "mux": { "enabled": false, "concurrency": 8 }
-  }
-]
-"outbounds": [
-  {
-    "tag": "proxy",
-    "protocol": "hysteria",
-    "settings": {
-      "version": 2,
-      "address": "70.34.215.221",
-      "port": 20335
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "drhystuichdfy.samanidempire.org"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "80747420-96c4-4a2f-83e6-eea4e46beb09"
-      }
-      ,"finalmask": {
-        "udp": [
-          {
-            "type": "salamander",
-            "settings": { "password": "U1wBrYQyFm" }
-          }
-        ]
-      }
-    },
-    "mux": { "enabled": false, "concurrency": 8 }
-  }
-]
-"outbounds": [
-  {
-    "tag": "proxy",
-    "protocol": "hysteria",
-    "settings": {
-      "version": 2,
-      "address": "140.238.213.114",
-      "port": 50160
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "140.238.213.114"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "84a506ca5aca505696a454d828420b3f"
-      }
-    },
-    "mux": { "enabled": false, "concurrency": 8 }
-  }
-]
-"outbounds": [
-  {
-    "tag": "proxy",
-    "protocol": "hysteria",
-    "settings": {
-      "version": 2,
-      "address": "140.238.213.114",
-      "port": 50160
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "140.238.213.114"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "84a506ca5aca505696a454d828420b3f"
-      }
-    },
-    "mux": { "enabled": false, "concurrency": 8 }
-  }
-]
-"outbounds": [
-  {
-    "tag": "proxy",
-    "protocol": "hysteria",
-    "settings": {
-      "version": 2,
-      "address": "140.238.213.114",
-      "port": 50160
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "www.bing.com"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "84a506ca5aca505696a454d828420b3f"
-      }
-    },
-    "mux": { "enabled": false, "concurrency": 8 }
-  }
-]
 ,
-  "dns": {
-    "servers": [
-      "8.8.8.8"
-    ]
-  },
-  "routing": {
-    "domainStrategy": "UseIp"
-  },
-  "remarks": "proxy"
-}
-,
-  "dns": {
-    "servers": [
-      "8.8.8.8"
-    ]
-  },
-  "routing": {
-    "domainStrategy": "UseIp"
-  },
-  "remarks": "proxy"
-}
-,
-  "dns": {
-    "servers": [
-      "8.8.8.8"
-    ]
-  },
-  "routing": {
-    "domainStrategy": "UseIp"
-  },
-  "remarks": "proxy"
-}
-,
-  "dns": {
-    "servers": [
-      "8.8.8.8"
-    ]
-  },
-  "routing": {
-    "domainStrategy": "UseIp"
-  },
-  "remarks": "proxy"
-}
-"outbounds": [
-  {
-    "tag": "proxy",
-    "protocol": "hysteria",
-    "settings": {
-      "version": 2,
-      "address": "185.92.220.240",
-      "port": 30205
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
       "tlsSettings": {
-        "serverName": "net2025.afsharidempire.uk"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "8864aa9f-7517-4fd5-aef1-32050eb3095d"
-      }
-      ,"finalmask": {
-        "udp": [
-          {
-            "type": "salamander",
-            "settings": { "password": "GdQ4bgvT8RFwuWi2" }
-          }
-        ]
+        "serverName": "smaller-independently-ball-mil.trycloudflare.com"
       }
     },
     "mux": { "enabled": false, "concurrency": 8 }
   }
 ]
-,
-  "dns": {
-    "servers": [
-      "8.8.8.8"
-    ]
-  },
-  "routing": {
-    "domainStrategy": "UseIp"
-  },
-  "remarks": "proxy"
-}
-,
-  "dns": {
-    "servers": [
-      "8.8.8.8"
-    ]
-  },
-  "routing": {
-    "domainStrategy": "UseIp"
-  },
-  "remarks": "proxy"
-}
-"outbounds": [
-  {
-    "tag": "proxy",
-    "protocol": "hysteria",
-    "settings": {
-      "version": 2,
-      "address": "99f501e5-tpneo0-tpv2b9-1o8ak.sg7.hyhuawei.com",
-      "port": 443
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "99f501e5-tpneo0-tpv2b9-1o8ak.sg7.hyhuawei.com"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "8bb68d04-6973-11ee-b518-f23c9164ca5d"
-      }
-    },
-    "mux": { "enabled": false, "concurrency": 8 }
-  }
-]
-,
-  "dns": {
-    "servers": [
-      "8.8.8.8"
-    ]
-  },
-  "routing": {
-    "domainStrategy": "UseIp"
-  },
-  "remarks": "proxy"
-}
-"outbounds": [
-  {
-    "tag": "proxy",
-    "protocol": "hysteria",
-    "settings": {
-      "version": 2,
-      "address": "176.114.83.154",
-      "port": 443
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "xyjwejnigcdsxbavjr.fcloudservices.site"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "8db90030-af40-0001-bd7b-80bef447c450"
-      }
-    },
-    "mux": { "enabled": false, "concurrency": 8 }
-  }
-]
-,
-  "dns": {
-    "servers": [
-      "8.8.8.8"
-    ]
-  },
-  "routing": {
-    "domainStrategy": "UseIp"
-  },
-  "remarks": "proxy"
-}
-"outbounds": [
-  {
-    "tag": "proxy",
-    "protocol": "hysteria",
-    "settings": {
-      "version": 2,
-      "address": "128.254.186.113",
-      "port": 13337
-    },
-    "streamSettings": {
-      "network": "hysteria",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "mother-earth.fyi"
-      },
-      "hysteriaSettings": {
-        "version": 2,
-        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-      }
-    },
-    "mux": { "enabled": false, "concurrency": 8 }
-  }
-]
-,
-  "dns": {
-    "servers": [
-      "8.8.8.8"
-    ]
-  },
-  "routing": {
-    "domainStrategy": "UseIp"
-  },
-  "remarks": "proxy"
-}
 ,
   "dns": {
     "servers": [

@@ -1,0 +1,71 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 4107,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "trtn.fusetea.ir",
+          "port": 4545,
+          "users": [
+            {
+              "id": "b5fa8497-0473-44e0-b85c-30e3151ba72a",
+              "encryption": "none"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "reality",
+      "xhttpSettings": {
+        "host": "",
+        "path": "/",
+        "mode": "auto"
+      }
+,
+      "realitySettings": {
+        "serverName": "www.aparat.com",
+        "fingerprint": "chrome",
+        "password": "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM",
+        "shortId": "1d1307693a8f18f9"
+      }
+    },
+    "mux": {
+      "enabled": false,
+      "concurrency": 8
+    }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

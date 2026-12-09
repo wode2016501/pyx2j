@@ -1,0 +1,65 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 6769,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "node.socks5.kdns.fr",
+          "port": 0,
+          "users": [
+            {
+              "id": "3d69d9bc-eaae-42bd-828f-6894c7d7edbf",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "id",
+      "wsSettings": {
+        "path": "/3d69d9bc-eaae-42bd-828f-6894c7d7edbf-vm",
+        "host": "resolution-secretary-presence-amazing.trycloudflare.com"
+      }
+,
+      "tlsSettings": {
+        "serverName": "resolution-secretary-presence-amazing.trycloudflare.com"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

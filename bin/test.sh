@@ -10,7 +10,12 @@ json="config/$port.json"
 x2j="${url%%:*}.sh"
 if which "$x2j" >/dev/null; then
     sed "s/PORT/$port/g" etc/json/1.json >"$json"
-    "$x2j" "$url" >>"$json"
+    if "$x2j" "$url" >>"$json";then
+	    :
+    else
+	     echo "[-] 解析失败"
+	     rm "$json"
+    fi
     cat etc/json/2.json >>"$json"
 else
     echo "[-] x2j失败"

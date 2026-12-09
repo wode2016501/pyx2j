@@ -1,0 +1,65 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 6431,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "J3Nz0zA0r13AoVhH.v.3dns.vip",
+          "port": 443,
+          "users": [
+            {
+              "id": "1abe49dedb6e4f65a0f0a5ea79ddefad",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "id",
+      "wsSettings": {
+        "path": "/ws-vmess",
+        "host": "J3Nz0zA0r13AoVhH.v.3dns.vip"
+      }
+,
+      "tlsSettings": {
+        "serverName": "J3Nz0zA0r13AoVhH.v.3dns.vip"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

@@ -1,0 +1,67 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 6893,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "mute-math-d64e.0e503992ad7026.WOrKERs.deV",
+          "port": 443,
+          "users": [
+            {
+              "id": "03fcc618-b93d-6796-6aed-8a38c975d581",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "sni",
+      "wsSettings": {
+        "path": "/aveiror.com:443/linkvws",
+        "host": "mute-math-d64e.0e503992ad7026.woRKERS.DeV"
+      }
+,
+      "tlsSettings": {
+        "serverName": "mute-math-d64e.0e503992ad7026.woRKERS.DeV",
+        "alpn": ["h3,h2,http/1.1"],
+        "fingerprint": "edge"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

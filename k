@@ -1,0 +1,1 @@
+{"ps":"IR 🇮🇷 | @Raydikalx | 3A9152","add":"s1.connect.bloroxy.net","port":1159,"id":"2f1a500f-4ee9-4fef-ba53-0808ccf86b94","v":"2","aid":1,"scy":"aes-128-gcm","net":,"type":"none","host":"","path":"","tls":"","sni":"none","alpn":""}

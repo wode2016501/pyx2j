@@ -1,0 +1,67 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 11175,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "superjinx108-production-9736.up.railway.app",
+          "port": 0,
+          "users": [
+            {
+              "id": "83dfaddf-cf56-4399-918d-52ace5632acb",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "type",
+      "wsSettings": {
+        "path": "/stream/b2f46cb5-846b-4baa-b01c-4111b43686df?ed=2560",
+        "host": "superjinx108-production-9736.up.railway.app"
+      }
+,
+      "tlsSettings": {
+        "serverName": "superjinx108-production-9736.up.railway.app",
+        "alpn": ["http/1.1"],
+        "fingerprint": "firefox"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

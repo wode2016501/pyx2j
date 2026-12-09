@@ -1,0 +1,71 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 4008,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "31.77.6.99",
+          "port": 2096,
+          "users": [
+            {
+              "id": "156e8a8c-4641-4b2b-bd6f-dc3f3614922d",
+              "encryption": "none"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "reality",
+      "xhttpSettings": {
+        "host": "",
+        "path": "/api/v2",
+        "mode": "packet-up"
+      }
+,
+      "realitySettings": {
+        "serverName": "meadowlaneatelier.com",
+        "fingerprint": "firefox",
+        "password": "w4NRpukqo9NoVX77GJUzNQ5ZRKTZQcT4-0XQ8F_aqT4",
+        "shortId": "92487f5620fb54"
+      }
+    },
+    "mux": {
+      "enabled": false,
+      "concurrency": 8
+    }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

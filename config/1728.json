@@ -8,7 +8,7 @@
   "inbounds": [
     {
       "tag": "in_proxy",
-      "port": 4389,
+      "port": 4931,
       "protocol": "http",
       "listen": "0.0.0.0",
       "settings": {
@@ -25,11 +25,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "45.92.143.22",
-          "port": 443,
+          "address": "103.106.229.177",
+          "port": 21002,
           "users": [
             {
-              "id": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+              "id": "67952583-8572-42e1-943d-0602794f885b",
               "encryption": "none"
             }
           ]
@@ -37,19 +37,13 @@
       ]
     },
     "streamSettings": {
-      "network": "xhttp",
+      "network": "tcp",
       "security": "reality",
-      "xhttpSettings": {
-        "host": "",
-        "path": "/405a9161442e",
-        "mode": "auto"
-      }
-,
       "realitySettings": {
-        "serverName": "878a3bx.pl17.hopnode.icu",
+        "serverName": "www.cloudflare.com",
         "fingerprint": "chrome",
-        "password": "_NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U",
-        "shortId": "5f848932f8ec5dcd"
+        "password": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "shortId": "d9a6b52e98121db2"
       }
     },
     "mux": {

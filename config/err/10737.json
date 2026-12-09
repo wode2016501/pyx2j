@@ -1,0 +1,67 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 10737,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "hassan12-production-bb84.up.railway.app",
+          "port": 443,
+          "users": [
+            {
+              "id": "ee12120b-1200-4dbf-95de-2ec9602d7532",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "type",
+      "wsSettings": {
+        "path": "/cdn/2ab367c6-4579-4ff5-b05b-acbda841ffc1/m?ed=2560",
+        "host": "hassan12-production-bb84.up.railway.app"
+      }
+,
+      "tlsSettings": {
+        "serverName": "hassan12-production-bb84.up.railway.app",
+        "alpn": ["http/1.1"],
+        "fingerprint": "safari"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

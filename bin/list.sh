@@ -9,7 +9,7 @@ sed -e 's#raw/##g' -e 's#https://github.com#https://raw.githubusercontent.com#g'
 printf -v now '%(%Y-%m-%d)T' -1 || exec echo "[-] 使用bash试试"
 mkdir -p "list/$now"
 echo >0
-cat "$list" | while read url; do
+ grep '^http'  "$list" | while read url; do
     test -n "$url" || continue
     [[ "$url" == \#* ]] && continue
     md5="$(echo "$url" | md5sum | awk '{printf $1}')"
