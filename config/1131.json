@@ -1,0 +1,55 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 4645,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "81.177.219.9",
+      "port": 443
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "qospnctxoflmacqsro.fcloudservices.site",
+        "pinnedPeerCertSha256": "e3836e86605bafc05e85d3010baf67347f5b872433af918d1057b512c7bef713"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "95317ccf-0184-0001-a6c9-2157338f3f94"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}

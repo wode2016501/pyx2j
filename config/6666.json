@@ -1,0 +1,360 @@
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "logLevel": "error",
+    "DNSLog": false
+  },
+  "inbounds": [
+    {
+      "tag": "in_proxy",
+      "port": 6666,
+      "protocol": "http",
+      "listen": "0.0.0.0",
+      "settings": {
+        "auth": "noauth",
+        "userLevel": 8
+      }
+    }
+  ],
+  
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.146",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "128.254.186.146"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.146",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "127.0.0.1"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.146",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "128.254.186.146"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.146",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "mother-earth.fyi"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.163",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "128.254.186.163"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.146",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "off"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.163",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "128.254.186.163"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.163",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "mother-earth.fyi"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.163",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "mother-earth.fyi%23"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
+"outbounds": [
+  {
+    "tag": "proxy",
+    "protocol": "hysteria",
+    "settings": {
+      "version": 2,
+      "address": "128.254.186.163",
+      "port": 13337
+    },
+    "streamSettings": {
+      "network": "hysteria",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "mother-earth.fyi%2523"
+      },
+      "hysteriaSettings": {
+        "version": 2,
+        "auth": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+      }
+    },
+    "mux": { "enabled": false, "concurrency": 8 }
+  }
+]
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
+,
+  "dns": {
+    "servers": [
+      "8.8.8.8"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy"
+}
