@@ -1,12 +1,12 @@
-#! /bin/bash
+#! /bin/sh
 test -n "$EPOCHREALTIME"|| exec echo "[-] 不支持的shell 请使用bash"
-test "$!" && exec echo "[-] 不支持的shell 请使用bash"
+test -d tmp||mkdir -p tmp
 export PATH=bin/x2j:bin:$PATH
 port=6666
 url="vless://ad297a2b-ae17-4d2d-8fce-e2eafb89b145@89.106.88.5:20443?security=reality&encryption=none&pbk=-AdhgMZeNHR2zAmGWa5peg7Ni0-e4IVMoSzydC9n7C4&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=dest1.cdn-update.rutube.info&sid=08#%F0%9F%87%AA%F0%9F%87%AAEE_1%7C1.6MB%2Fs"
 test -n "$1" && url="$1"
 test -n "$2" && port="$2"
-
+echo >"tmp/$port"
 json="config/$port.json"
 
 x2j="${url%%:*}.sh"
@@ -56,7 +56,7 @@ if curl -I --retry 0 --connect-timeout 6 -o /dev/null -s https://www.google.com;
     echo "[+]  $ms ms \"$url\""
     mv "$json" "config/$ms.json"
 else
-    echo "[-] 测试失败"
+    echo "[-] 测试失败 $port"
     rm "$json"
 fi
 

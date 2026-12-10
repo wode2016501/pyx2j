@@ -34,9 +34,9 @@ echo >2
 cat "$list" | awk '{if(n==0)n=4000;  printf("task_%0.4d:\n",n++);print "\t@status-1.sh \""$0"\" "n}' >>2
 cat "$list" | awk '{if(n==0)n=4000;  printf(" task_%0.4d",n++)}' >>1
 echo >>1
-cat 1 2 >Makefile
+cat 1 2 >Makefile0
 rm "$list" 1 2
 echo "运行: make -j10"
 find "$dir" -maxdepth 1 -type f| xargs  rm
 
-make -j10
+make -j10 -f Makefile0

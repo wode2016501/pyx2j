@@ -27,8 +27,8 @@ mv 0.tmp "$list"
 
 echo -n "all:" >1
 echo >2
-cat "$list" | awk '{if(n==0)n=4000;  printf("task_%0.4d:\n",n++);print "\t@status.sh \""$0"\" "n}' >>2
-cat "$list" | awk '{if(n==0)n=4000;  printf(" task_%0.4d",n++)}' >>1
+cat "$list" | awk '{if(n==0)n=4000;  printf("tmp/%0.4d:\n",n)  >> "2";print "\t@status.sh \""$0"\" "n >> "2";printf(" tmp/%0.4d",n) >>"1";n++}'
+
 echo >>1
 cat 1 2 >Makefile
 rm "$list" 1 2
