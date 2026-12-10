@@ -1,0 +1,14 @@
+,  
+"dns": {
+    "servers": ["8.8.8.8"]
+  },
+  "routing": {
+    "domainStrategy": "UseIp"
+  },
+  "remarks": "proxy",
+  "metrics": {
+    "tag": "Metrics",
+    "listen": "127.0.0.1:11111"
+  }
+}
+

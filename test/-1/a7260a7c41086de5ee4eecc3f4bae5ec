@@ -1,0 +1,1 @@
+vless://95647d85-c055-4c04-93a2-25ebf46be05b@777.gosru.com:443?mode=stream-one&path=%2Fstable-in-443%2F&security=tls&alpn=h2&encryption=none&extra=%7B%22xPaddingBytes%22%3A%2264-256%22%2C%22scMaxEachPostBytes%22%3A1000000%7D&host=777.gosru.com&fp=firefox&type=xhttp&sni=777.gosru.com
