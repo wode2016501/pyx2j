@@ -1,12 +1,12 @@
 #! /bin/bash
 export PATH=bin/x2jbin:bin:$PATH
+printf -v now '%(%Y-%m-%d)T' -1 || exec echo "[-] 使用bash试试"
 list=etc/url.list
 mkdir -p list
 test -f "$list" || exec echo "[-] 没有$list文件"
 test -d list || exec echo "[-] 没有list目录"
 sed -e 's#raw/##g' -e 's#https://github.com#https://raw.githubusercontent.com#g' "$list" -i
 #printf -v now '%(%Y-%d-%m_%-H:%M:%S)T' -1 || exec echo "[-] 使用bash试试"
-printf -v now '%(%Y-%m-%d)T' -1 || exec echo "[-] 使用bash试试"
 mkdir -p "list/$now"
 echo >0
  grep '^http'  "$list" | while read url; do
