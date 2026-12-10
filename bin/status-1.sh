@@ -35,8 +35,8 @@ pids="$!"
 trap "kill -2 $pids 2>/dev/null" EXIT
 #trap 'kill -2 $pids 2>/dev/null' EXIT #智能前面，后面都可以添加多个pids="$pids $!" 反正退出时才获取pids  上面固化了pids
 
-sleep 1
-if jobs -l | grep xray | grep Running >/dev/null; then
+usleep 150000
+if kill -0 $pids  2>/dev/null ; then
     :
 else
     mv  "$json"  "config/err"
@@ -44,14 +44,15 @@ else
 fi
 #echo "[+] 服务启动成功"
 #echo "[+] 测试中"
-export https_proxy=http://127.0.0.1:$port
+
 sleep 1
-if jobs -l | grep xray | grep Running >/dev/null; then
+if  kill -0 $pids  2>/dev/null; then
     :
 else
     mv  "$json"  "config/err"
     exec echo "[-] 服务启动失败"
 fi
+export https_proxy=http://127.0.0.1:$port
 start=$EPOCHREALTIME
 if curl -I --retry 0 --connect-timeout 6 -o /dev/null -s https://www.google.com; then
     ms="$(((${EPOCHREALTIME/./} - ${start/./}) / 1000))"
