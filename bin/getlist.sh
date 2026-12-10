@@ -1,6 +1,7 @@
 #! /bin/bash
 export PATH=bin/x2jbin:bin:$PATH
-printf -v now '%(%Y-%m-%d)T' -1 || exec echo "[-] 使用bash试试"
+#printf -v now '%(%Y-%m-%d)T' -1 || exec echo "[-] 使用bash试试"
+now="$(date +'%Y-%m-%d'|tr -d '\n')"
 list=etc/url.list
 mkdir -p list
 test -f "$list" || exec echo "[-] 没有$list文件"
